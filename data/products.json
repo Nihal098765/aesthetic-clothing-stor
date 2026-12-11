@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Essential Oversized Tee",
+    "price": 899,
+    "category": "oversized",
+    "badge": "BESTSELLER",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600"
+  },
+  {
+    "id": 2,
+    "name": "Urban Graphic T-Shirt",
+    "price": 1099,
+    "category": "graphic",
+    "badge": "NEW",
+    "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600"
+  },
+  {
+    "id": 3,
+    "name": "Classic Minimal Tee",
+    "price": 799,
+    "category": "minimal",
+    "badge": "",
+    "image": "https://images.unsplash.com/photo-1527719327859-c6ce80353573?w=600"
+  },
+  {
+    "id": 4,
+    "name": "Street Culture Tee",
+    "price": 1199,
+    "category": "streetwear",
+    "badge": "TRENDING",
+    "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600"
+  },
+  {
+    "id": 5,
+    "name": "Relaxed Fit Oversized",
+    "price": 999,
+    "category": "oversized",
+    "badge": "",
+    "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=600"
+  },
+  {
+    "id": 6,
+    "name": "Abstract Art Graphic Tee",
+    "price": 1299,
+    "category": "graphic",
+    "badge": "NEW",
+    "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600"
+  },
+  {
+    "id": 7,
+    "name": "Everyday Basic Tee",
+    "price": 699,
+    "category": "minimal",
+    "badge": "",
+    "image": "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=600"
+  },
+  {
+    "id": 8,
+    "name": "Modern Streetwear Tee",
+    "price": 1399,
+    "category": "streetwear",
+    "badge": "LIMITED",
+    "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=600"
+  }
+]

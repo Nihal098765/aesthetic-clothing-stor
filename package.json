@@ -1,0 +1,12 @@
+{
+  "name": "aesthetic-store",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "setup-admin": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\setup-admin.ps1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

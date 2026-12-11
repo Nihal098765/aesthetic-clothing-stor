@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | AESTHETIC</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="admin-page">
+    <header class="admin-page-header">
+        <a href="INDEX.html" class="logo" aria-label="Back to Aesthetic store">
+            <img src="logo-transparent.png" alt="AESTHETIC">
+        </a>
+        <a class="admin-back-link" href="INDEX.html">← BACK TO STORE</a>
+    </header>
+
+    <main class="admin-auth-layout">
+        <section class="admin-card register-card" aria-labelledby="registerTitle">
+            <div class="admin-card-heading">
+                <p class="eyebrow">WELCOME TO AESTHETIC</p>
+                <h1 id="registerTitle">CREATE YOUR ACCOUNT</h1>
+                <p id="accountPageDescription">Join the community. Your next favourite fit starts here.</p>
+            </div>
+
+            <form class="admin-form register-form" id="registerForm">
+                <label for="registerName">Full name</label>
+                <input id="registerName" name="name" autocomplete="name" maxlength="100" required>
+
+                <label for="registerPhone">Phone number</label>
+                <input id="registerPhone" name="phone" type="tel" autocomplete="tel" maxlength="24"
+                    placeholder="+91 9876543210" required>
+
+                <label for="registerEmail">Email address</label>
+                <input id="registerEmail" name="email" type="email" autocomplete="email" maxlength="254" required>
+
+                <label for="registerPassword">Password</label>
+                <input id="registerPassword" name="password" type="password" autocomplete="new-password"
+                    minlength="10" maxlength="128" aria-describedby="passwordHint" required>
+                <p class="register-hint" id="passwordHint">Use at least 10 characters.</p>
+
+                <label for="registerConfirmPassword">Confirm password</label>
+                <input id="registerConfirmPassword" name="confirmPassword" type="password" autocomplete="new-password"
+                    minlength="10" maxlength="128" required>
+
+                <label class="register-consent">
+                    <input name="terms" type="checkbox" required>
+                    <span>I agree to the store terms and privacy policy.</span>
+                </label>
+
+                <button class="btn btn-dark" type="submit">CREATE ACCOUNT</button>
+                <p class="admin-message" id="registerMessage" role="status" aria-live="polite"></p>
+            </form>
+
+            <p class="register-signin" id="showLoginPrompt">Already have an account?
+                <button class="account-switch" id="showLoginButton" type="button">Sign in</button>
+            </p>
+
+            <form class="admin-form register-form" id="customerLoginForm" hidden>
+                <label for="customerLoginIdentifier">Phone number or registered email</label>
+                <input id="customerLoginIdentifier" name="phone" autocomplete="username"
+                    placeholder="Phone number or registered email" required>
+                <p class="register-hint">Older accounts without a saved phone number can sign in with their registered email.</p>
+
+                <label for="customerLoginPassword">Password</label>
+                <input id="customerLoginPassword" name="password" type="password"
+                    autocomplete="current-password" maxlength="128" required>
+
+                <button class="btn btn-dark" type="submit">SIGN IN</button>
+                <p class="admin-message" id="customerLoginMessage" role="alert" aria-live="polite"></p>
+            </form>
+
+            <p class="register-signin" id="showRegisterPrompt" hidden>
+                New to AESTHETIC? <button class="account-switch" id="showRegisterButton" type="button">Create account</button>
+            </p>
+
+            <section class="customer-profile" id="customerProfile" aria-labelledby="customerProfileTitle" hidden>
+                <h2 id="customerProfileTitle">MY ACCOUNT</h2>
+                <p id="customerProfileName"></p>
+                <p id="customerProfileEmail"></p>
+                <p id="customerProfilePhone"></p>
+                <form class="admin-form" id="customerPhoneForm">
+                    <label for="customerPhone">Phone number</label>
+                    <input id="customerPhone" name="phone" type="tel" autocomplete="tel" maxlength="24"
+                        placeholder="+91 9876543210" required>
+                    <p class="register-hint">Add or update your phone number to use it for future sign-ins.</p>
+                    <button class="btn btn-dark" type="submit">SAVE PHONE NUMBER</button>
+                    <p class="admin-message" id="customerPhoneMessage" role="status" aria-live="polite"></p>
+                </form>
+                <button class="btn btn-outline customer-logout" id="customerLogout" type="button">LOG OUT</button>
+            </section>
+        </section>
+    </main>
+
+    <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+        <a href="INDEX.html#home">
+            <i class="fa-solid fa-house" aria-hidden="true"></i>
+            <span>HOME</span>
+        </a>
+        <a href="INDEX.html#shop">
+            <i class="fa-solid fa-store" aria-hidden="true"></i>
+            <span>SHOP</span>
+        </a>
+        <a href="INDEX.html#categories">
+            <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+            <span>COLLECTIONS</span>
+        </a>
+        <a href="INDEX.html#shop" aria-label="Wishlist">
+            <i class="fa-regular fa-heart" aria-hidden="true"></i>
+            <span>WISHLIST</span>
+        </a>
+        <a href="INDEX.html#shop" aria-label="Shopping cart">
+            <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+            <span>CART</span>
+        </a>
+        <a href="#registerTitle" aria-label="Profile" aria-current="page">
+            <i class="fa-solid fa-user" aria-hidden="true"></i>
+            <span>PROFILE</span>
+        </a>
+    </nav>
+
+    <script src="register.js"></script>
+</body>
+
+</html>
